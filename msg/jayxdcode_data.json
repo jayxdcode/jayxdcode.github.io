@@ -1,5 +1,5 @@
 {
-  "lastUpdate": 20270101,
+  "lastUpdate": 20270102,
   "pinnedRepos": [
     {
       "name": "jayxdcode.github.io",
@@ -35,6 +35,19 @@
     }
   ],
   "latestModifiedRepos": [
+    {
+      "name": "rpm-gen",
+      "url": "https://github.com/jayxdcode/rpm-gen",
+      "description": null,
+      "updatedAt": "2027-01-01T16:55:28Z",
+      "defaultBranchRef": {
+        "target": {
+          "history": {
+            "totalCount": 0
+          }
+        }
+      }
+    },
     {
       "name": "piped-instances",
       "url": "https://github.com/jayxdcode/piped-instances",
@@ -105,19 +118,6 @@
       "url": "https://github.com/jayxdcode/lyrxl",
       "description": null,
       "updatedAt": "2026-05-22T18:10:54Z",
-      "defaultBranchRef": {
-        "target": {
-          "history": {
-            "totalCount": 0
-          }
-        }
-      }
-    },
-    {
-      "name": "src-backend",
-      "url": "https://github.com/jayxdcode/src-backend",
-      "description": null,
-      "updatedAt": "2026-05-09T10:15:08Z",
       "defaultBranchRef": {
         "target": {
           "history": {
